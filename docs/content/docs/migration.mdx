@@ -78,6 +78,13 @@ configured URLs. Add public authentication URLs to the application's sitemap if
 needed, using the same path configuration. Private settings and administration
 pages remain excluded and carry `noindex` metadata.
 
+## 3.0.4 and Better Auth 1.7.30
+
+When moving to Stack 6.2.4 and DB 3.0.2, upgrade Better Auth, core, API key,
+passkey and any OAuth provider, SSO or Stripe plugins to 1.7.30 together.
+Use utils 0.5.2, fetch 1.3.3 and better-call 1.4.6. Existing applications on
+Auth 1.7.6 or 1.7.14 can keep their current versions.
+
 ## 3.0.3: Stack 6 compatibility
 
 Use `@btst/better-auth-ui@3.0.3` with Stack 6. The companion continues to use
