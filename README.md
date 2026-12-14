@@ -1,13 +1,12 @@
 # Better Auth UI for BTST
 
 `@btst/better-auth-ui` packages Better Auth UI's React/shadcn components as optional
-BTST client plugins. Version 3.0.4-beta.2 tracks upstream **1.7.32** and supports
-**BTST 4, 5 and 6**, the Core 6.2.0 betas, 6.2.3-beta.0 and 6.2.4-beta.0,
-**React 19.2.6+**, and **Tailwind 4.3.2+**.
+BTST client plugins. Version 3.0.4 tracks upstream **1.7.32** and supports
+**BTST 4, 5 and 6**, **React 19.2.6+**, and **Tailwind 4.3.2+**.
 
 Use Better Auth **1.7.6**, **1.7.14** or **1.7.30**. Keep API key, passkey and
 any optional OAuth provider, SSO or Stripe plugins on the same version as
-Better Auth. For the Core 6.2.4-beta.0 release, use Auth and core 1.7.30,
+Better Auth. For Core 6.2.4 and DB 3.0.2, use Auth and core 1.7.30,
 utils 0.5.2, fetch 1.3.3 and better-call 1.4.6.
 
 Applications keep ownership of their native Better Auth server/client configuration,
